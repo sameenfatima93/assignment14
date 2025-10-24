@@ -93,7 +93,7 @@
     let deletedIndex = null;
     let currentEditRow = null;
 
-    // Add Student
+    
     document.getElementById("addForm").addEventListener("submit", function(e){
       e.preventDefault();
       const name = document.getElementById("name").value;
@@ -116,11 +116,11 @@
         </td>
       `;
 
-      // clear input fields
+      
       document.getElementById("addForm").reset();
     });
 
-    // Delete Function
+    
     function delet(btn) {
       const row = btn.parentNode.parentNode;
       const table = document.getElementById("studentTable");
@@ -141,7 +141,7 @@
       });
     }
 
-    // Undo Delete
+    
     function undoDelete() {
       if (deletedRow) {
         const table = document.getElementById("studentTable");
@@ -154,7 +154,7 @@
       }
     }
 
-    // Edit Function
+  
     function edit(btn) {
       currentEditRow = btn.parentNode.parentNode;
       document.getElementById("editForm").style.display = "block";
@@ -165,7 +165,7 @@
       document.getElementById("editRoll").value = currentEditRow.cells[4].innerText;
     }
 
-    // Update Student
+    
     function updateStudent() {
       currentEditRow.cells[1].innerText = document.getElementById("editName").value;
       currentEditRow.cells[2].innerText = document.getElementById("editFname").value;
@@ -176,7 +176,7 @@
       document.getElementById("editForm").style.display = "none";
     }
 
-    // Cancel Edit
+    
     function cancelEdit() {
       document.getElementById("editForm").style.display = "none";
     }
